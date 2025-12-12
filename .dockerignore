@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.github
+.idea
+.vercel
+*.log
+.env*
+vercel.json
+.vercelignore
+README.md
+CONTRIBUTING.md

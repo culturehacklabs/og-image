@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  og-image:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+      - PORT=3000
+      - OG_HTML_DEBUG=0
+    volumes:
+      - ./dist:/app/dist
+      - ./public:/app/public
